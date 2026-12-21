@@ -1,13 +1,13 @@
 {
   "app": "albadeel-althaki",
-  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/albadeel-althaki-0.6.34.zip",
+  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/albadeel-althaki-0.6.35.zip",
   "manifest_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/manifest.json",
   "min_version": "0.6.0",
-  "notes_ar": "شكل بطاقات الإعدادات مثل الصور، خط إعدادات وقائمة أصغر، إخفاء شريط تمرير الإعدادات مع بقاء التمرير، قائمة تبويبات لاصقة، وبطاقة تحديثات بفحص وتطبيق موقّع وبيانات نشر جاهزة للصق.",
+  "notes_ar": "إخفاء شريط تمرير الإعدادات نهائياً مع بقاء التمرير شغالاً، وخط الإعدادات والقائمة الأصغر.",
   "notes_en": "",
-  "package_file": "albadeel-althaki-0.6.34.zip",
-  "package_sha256": "63794cb2b1c73dca38cc106420331070905f27294153ce72f2b54d1adb103890",
-  "package_size": 640070,
-  "released_at": "2026-12-21T14:06:48",
-  "version": "0.6.34"
+  "package_file": "albadeel-althaki-0.6.35.zip",
+  "package_sha256": "03c2368cd6e9c5d01350bae3a72c9e7339b75c9881ac87e9a7e6d0cc0cc197a5",
+  "package_size": 641089,
+  "released_at": "2026-12-21T15:20:59",
+  "version": "0.6.35"
 }
