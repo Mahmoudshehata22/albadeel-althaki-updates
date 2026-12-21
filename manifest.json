@@ -1,0 +1,13 @@
+{
+  "app": "albadeel-althaki",
+  "download_url": "",
+  "manifest_url": "",
+  "min_version": "0.6.0",
+  "notes_ar": "شكل بطاقات الإعدادات مثل الصور، خط إعدادات وقائمة أصغر، إخفاء شريط تمرير الإعدادات مع بقاء التمرير، قائمة تبويبات لاصقة، وبطاقة تحديثات بفحص وتطبيق موقّع وبيانات نشر جاهزة للصق.",
+  "notes_en": "",
+  "package_file": "albadeel-althaki-0.6.34.zip",
+  "package_sha256": "63794cb2b1c73dca38cc106420331070905f27294153ce72f2b54d1adb103890",
+  "package_size": 640070,
+  "released_at": "2026-12-21T13:37:11",
+  "version": "0.6.34"
+}
