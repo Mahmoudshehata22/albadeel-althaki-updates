@@ -1,0 +1,12 @@
+{
+  "app": "albadeel-althaki-owner",
+  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/owner-tool-0.6.39.zip",
+  "manifest_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/owner-manifest.json",
+  "notes_ar": "فحص التحديثات بقى داخل الصفحة بلا قفزة لأعلى، والنتيجة تظهر بجانب زر افحص دلوقتي: البرنامج على أحدث إصدار أو فيه تحديث جديد.",
+  "notes_en": "",
+  "package_file": "owner-tool-0.6.39.zip",
+  "package_sha256": "be6f9e266682296a5f83ee8c67ba9e2a057ce6fbe84c016c6be29192302ad054",
+  "package_size": 622712,
+  "released_at": "2026-12-24T19:17:38",
+  "version": "0.6.39"
+}
