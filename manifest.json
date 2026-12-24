@@ -1,13 +1,13 @@
 {
   "app": "albadeel-althaki",
-  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/albadeel-althaki-0.6.36.zip",
+  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/albadeel-althaki-0.6.39.zip",
   "manifest_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/manifest.json",
   "min_version": "0.6.0",
-  "notes_ar": "كروت الإعدادات أصغر و3 جنب بعض على سطح المكتب و2 على التابلت و1 على الموبايل، بلا قص ولا شريط تمرير ظاهر.",
+  "notes_ar": "فحص التحديثات بقى داخل الصفحة بلا قفزة لأعلى، والنتيجة تظهر بجانب زر افحص دلوقتي: البرنامج على أحدث إصدار أو فيه تحديث جديد.",
   "notes_en": "",
-  "package_file": "albadeel-althaki-0.6.36.zip",
-  "package_sha256": "365ec9800de2b4debaf14ee6eb8a0ee2a1360c7f2c7b82bb4d09a2809072429b",
-  "package_size": 642875,
-  "released_at": "2026-12-21T17:18:03",
-  "version": "0.6.36"
+  "package_file": "albadeel-althaki-0.6.39.zip",
+  "package_sha256": "447b839a289cbd89fc2174d083e45d69f799f5ae4e90d2aec97ac5e54e2622e2",
+  "package_size": 595297,
+  "released_at": "2026-12-24T19:17:38",
+  "version": "0.6.39"
 }
