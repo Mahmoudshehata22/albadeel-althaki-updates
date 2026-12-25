@@ -1,12 +1,12 @@
 {
   "app": "albadeel-althaki-owner",
-  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/owner-tool-0.6.39.zip",
+  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/owner-tool-0.6.43.zip",
   "manifest_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/owner-manifest.json",
   "notes_ar": "تناسق الإعدادات كلها: كارتا لوجو الشركة وشعار البرنامج نصف العرض بالتساوي، وكارت استيراد البيانات بالعرض كله، وكل تبويبات الإعدادات بلا كارت وحيد ضيق أو فراغ جانبي، والأزرار بعرضها الطبيعي بلا كسر كلمات.",
   "notes_en": "",
-  "package_file": "owner-tool-0.6.39.zip",
-  "package_sha256": "be6f9e266682296a5f83ee8c67ba9e2a057ce6fbe84c016c6be29192302ad054",
-  "package_size": 622712,
-  "released_at": "2026-12-25T13:53:18",
-  "version": "0.6.39"
+  "package_file": "owner-tool-0.6.43.zip",
+  "package_sha256": "13dd7c2108d6bf63ad399776c0356be959a32ec9e24547aaa90b529f52cc0af1",
+  "package_size": 628298,
+  "released_at": "2026-12-25T14:10:37",
+  "version": "0.6.43"
 }
