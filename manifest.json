@@ -1,13 +1,13 @@
 {
   "app": "albadeel-althaki",
-  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/albadeel-althaki-0.6.39.zip",
+  "download_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/albadeel-althaki-0.6.43.zip",
   "manifest_url": "https://raw.githubusercontent.com/Mahmoudshehata22/albadeel-althaki-updates/main/manifest.json",
   "min_version": "0.6.0",
   "notes_ar": "تناسق الإعدادات كلها: كارتا لوجو الشركة وشعار البرنامج نصف العرض بالتساوي، وكارت استيراد البيانات بالعرض كله، وكل تبويبات الإعدادات بلا كارت وحيد ضيق أو فراغ جانبي، والأزرار بعرضها الطبيعي بلا كسر كلمات.",
   "notes_en": "",
-  "package_file": "albadeel-althaki-0.6.39.zip",
-  "package_sha256": "447b839a289cbd89fc2174d083e45d69f799f5ae4e90d2aec97ac5e54e2622e2",
-  "package_size": 595297,
-  "released_at": "2026-12-25T13:53:18",
-  "version": "0.6.39"
+  "package_file": "albadeel-althaki-0.6.43.zip",
+  "package_sha256": "2ab2d5ca2e4a44188ee6d0b89d0a0da792f6fa9e90ab695cadfcde896fc2a9a8",
+  "package_size": 597756,
+  "released_at": "2026-12-25T14:10:37",
+  "version": "0.6.43"
 }
